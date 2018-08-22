@@ -14,4 +14,4 @@ Welcome to the OkinawaLovers wiki!
     * [보조금제도](https://github.com/kidodat/OkinawaLovers/wiki/%EB%B3%B4%EC%A1%B0%EA%B8%88-%EC%A0%95%EB%B3%B4)
 ---
 * 오케이 오키나와
-  * 영업대상 리스트[영업대상 리스트](https://github.com/kidodat/OkinawaLovers/wiki/%5BOk-Okinawa%5D%EC%98%81%EC%97%85-%EB%8C%80%EC%83%81%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+  * [영업대상 리스트](https://github.com/kidodat/OkinawaLovers/wiki/%5BOk-Okinawa%5D%EC%98%81%EC%97%85-%EB%8C%80%EC%83%81%EB%A6%AC%EC%8A%A4%ED%8A%B8)
