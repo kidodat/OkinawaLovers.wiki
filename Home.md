@@ -7,8 +7,10 @@ Welcome to the OkinawaLovers wiki!
 * 琉球B&M사업
   * 홈페이지 작성
     * [홈페이지 영업 리스트](https://github.com/kidodat/OkinawaLovers/wiki/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%98%81%EC%97%85-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+    * [가격정책](https://github.com/kidodat/OkinawaLovers/wiki/%EA%B0%80%EA%B2%A9%EC%A0%95%EC%B1%85)
   * 웹 광고
     * [한국 광고 업체](https://github.com/kidodat/OkinawaLovers/wiki/%ED%95%9C%EA%B5%AD-%EA%B4%91%EA%B3%A0-%EC%97%85%EC%B2%B4-%EC%A0%95%EB%B3%B4)
   * 補助金制度
+    * [보조금제도](https://github.com/kidodat/OkinawaLovers/wiki/%EB%B3%B4%EC%A1%B0%EA%B8%88-%EC%A0%95%EB%B3%B4)
 ---
 * 오케이 오키나와
